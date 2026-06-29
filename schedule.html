@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html,body{
+            background-color: cornflowerblue;
+        }
+    </style>
+</head>
+<body>
+   <header id="head">
+      <center> 
+        
+     <table style="width: 100%; height: 20%;">
+        <tr>
+        <td>
+            <img src="https://www.kindpng.com/picc/m/136-1368072_medical-education-icon-png-download-health-and-education.png" width="200px"></td>
+        <td align="center">
+            <h2 style="color:blue ;">ABC COLLEGE OF ENGINEERING </h2>
+            Presents
+            <h1 style="color: darkred;">TECH FEST 2026</h1>
+            <h5 style="color: rgb(26, 126, 207);"> <i>"Innovate • Intergate • Inspire"</i></h5>
+           🗓️ 12 - 14 th March 2026  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 📍ABC College Campus.Banglore.
+        
+        </td>
+        </td>
+        <td align="right">
+            <img src="https://mccbrisbane.org/wp-content/uploads/2016/12/Transparent-bg-Tech-Fest-logo.png"  width="300px" height="160px">
+        </td>
+        </tr>
+    </table> </center></header><hr>
+  <main>
+      <div class="container">
+        <div class="page-title">
+          <h1>Event Schedule</h1>
+          <div class="controls" role="region" aria-label="Schedule controls">
+            <input class="search" id="search" placeholder="Search by event or venue" aria-label="Search schedule" />
+            <select class="select" id="filter-day" aria-label="Filter by day">
+              <option value="">All days</option>
+              <option value="day1">Day 1</option>
+              <option value="day2">Day 2</option>
+              <option value="day3">Day 3</option>
+            </select>
+            <button class="btn" id="reset">Reset</button>
+          </div>
+        </div>
+
+        <div class="grid">
+          <section class="card" aria-labelledby="schedule-heading">
+            <h2 id="schedule-heading" style="margin-top:0">Full Schedule</h2>
+
+            <table class="schedule" id="scheduleTable" aria-describedby="schedule-heading">
+              <thead>
+                <tr>
+                  <th style="width:140px">Time</th>
+                  <th>Event</th>
+                  <th style="width:180px">Venue</th>
+                  <th style="width:120px">Coordinator</th>
+                  <th style="width:120px">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-day="day1">
+                  <td>09:00 AM – 10:00 AM</td>
+                  <td>
+                    <div class="mobile-row">Inauguration</div>
+                    <strong>Inauguration</strong>
+                    <div style="color:var(--muted);font-size:13px;margin-top:6px">Opening ceremony and keynote</div>
+                  </td>
+                  <td>Main Stage</td>
+                  <td>Prof. Sharma</td>
+                  <td><span class="status confirmed">Confirmed</span></td>
+                </tr>
+
+                <tr data-day="day1">
+                  <td>10:00 AM – 12:00 PM</td>
+                  <td>
+                    <div class="mobile-row">Coding Challenge</div>
+                    <strong>Coding Challenge</strong>
+                    <div style="color:var(--muted);font-size:13px;margin-top:6px">Individual algorithmic contest</div>
+                  </td>
+                  <td>Lab 1</td>
+                  <td>Mr. Kumar</td>
+                  <td><span class="status confirmed">Confirmed</span></td>
+                </tr>
+
+                <tr data-day="day1">
+                  <td>12:00 PM – 01:00 PM</td>
+                  <td>
+                    <div class="mobile-row">Lunch Break</div>
+                    <strong>Lunch Break</strong>
+                    <div style="color:var(--muted);font-size:13px;margin-top:6px">Refreshments at cafeteria</div>
+                  </td>
+                  <td>Cafeteria</td>
+                  <td>—</td>
+                  <td><span class="status break">Break</span></td>
+                </tr>
+
+                <tr data-day="day2">
+                  <td>01:00 PM – 04:00 PM</td>
+                  <td>
+                    <div class="mobile-row">Web Design</div>
+                    <strong>Web Design Competition</strong>
+                    <div style="color:var(--muted);font-size:13px;margin-top:6px">Build a responsive site in teams</div>
+                  </td>
+                  <td>Lab 2</td>
+                  <td>Ms. Reddy</td>
+                  <td><span class="status confirmed">Confirmed</span></td>
+                </tr>
+
+                <tr data-day="day2">
+                  <td>02:00 PM – 05:00 PM</td>
+                  <td>
+                    <div class="mobile-row">RoboRumble</div>
+                    <strong>RoboRumble</strong>
+                    <div style="color:var(--muted);font-size:13px;margin-top:6px">Autonomous robot battles</div>
+                  </td>
+                  <td>Seminar Hall</td>
+                  <td>Mr. Verma</td>
+                  <td><span class="status confirmed">Confirmed</span></td>
+                </tr>
+
+                <tr data-day="day3">
+                  <td>04:00 PM – 05:00 PM</td>
+                  <td>
+                    <div class="mobile-row">Paper Presentation</div>
+                    <strong>Paper Presentation</strong>
+                    <div style="color:var(--muted);font-size:13px;margin-top:6px">Student research presentations</div>
+                  </td>
+                  <td>Conference Hall</td>
+                  <td>Dr. Iyer</td>
+                  <td><span class="status confirmed">Confirmed</span></td>
+                </tr>
+
+                <tr data-day="day3">
+                  <td>05:00 PM – 06:00 PM</td>
+                  <td>
+                    <div class="mobile-row">Cultural Events</div>
+                    <strong>Cultural Events</strong>
+                    <div style="color:var(--muted);font-size:13px;margin-top:6px">Dance, music and performances</div>
+                  </td>
+                  <td>Main Stage</td>
+                  <td>Dr. Nair</td>
+                  <td><span class="status confirmed">Confirmed</span></td>
+                </tr>
+
+                <tr data-day="day3">
+                  <td>06:00 PM – 07:00 PM</td>
+                  <td>
+                    <div class="mobile-row">Valedictory</div>
+                    <strong>Valedictory & Awards</strong>
+                    <div style="color:var(--muted);font-size:13px;margin-top:6px">Closing ceremony and prize distribution</div>
+                  </td>
+                  <td>Main Stage</td>
+                  <td>Dr. Nair</td>
+                  <td><span class="status confirmed">Confirmed</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <aside class="card" aria-labelledby="sidebar-heading">
+            <h3 id="sidebar-heading" style="margin-top:0">Quick Info</h3>
+            <p style="margin:8px 0;color:var(--muted)">Use the controls to filter by day or search by event name and venue. Click Reset to show everything.</p>
+
+            <div style="margin-top:14px">
+              <h4 style="margin:0 0 8px 0">Legend</h4>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <div style="padding:8px;border-radius:8px;background:#ecfdf5;color:#065f46;font-weight:700">Confirmed</div>
+                <div style="padding:8px;border-radius:8px;background:#fff7ed;color:#92400e;font-weight:700">Pending</div>
+                <div style="padding:8px;border-radius:8px;background:#f8fafc;color:#374151;font-weight:700">Break</div>
+              </div>
+            </div>
+
+            <div style="margin-top:16px">
+              <h4 style="margin:0 0 8px 0">Contacts</h4>
+              <p style="margin:0;color:var(--muted)">Events team: <a href="mailto:events@abccollege.edu.in">events@abccollege.edu.in</a></p>
+              <p style="margin:8px 0 0 0;color:var(--muted)">Coordinator: +91 7337263702</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+     <footer>
+        <table style="width: 80%;">
+            <td>
+        🌐<a href="">Follow Us:</a>
+         <img src="https://freepnglogo.com/images/all_img/facebook-logo.png" width="20px"> 
+        <img src="https://static.vecteezy.com/system/resources/previews/021/495/954/original/instagram-logo-icon-free-png.png" width="20px">
+        <img src="https://pngdownload.io/wp-content/uploads/2023/12/YouTube-Logo-PNG-Symbol-for-Video-Platform-Transparent-jpg.webp"  width="20px">
+        <img src="https://cdn.freebiesupply.com/logos/large/2x/linkedin-icon-logo-png-transparent.png"  width="20px">
+        </td>
+        <td>
+            &copy; 2026 ABC College of Engineering. All Rights Reserved.
+        </td>
+        <td>
+        <a href="#head">⬆BAck to Top</a>
+            </td>
+    
+</body>
+</html>

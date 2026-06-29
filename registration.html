@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html,body{
+          background-color: rgba(125, 235, 232, 0.911);
+        }
+    </style>
+</head>
+<body>
+  <header id="head">
+      <center> 
+        
+     <table style="width: 100%; height: 20%;">
+        <tr>
+        <td>
+            <img src="https://www.kindpng.com/picc/m/136-1368072_medical-education-icon-png-download-health-and-education.png" width="200px"></td>
+        <td align="center">
+            <h2 style="color:blue ;">ABC COLLEGE OF ENGINEERING </h2>
+            Presents
+            <h1 style="color: darkred;">TECH FEST 2026</h1>
+            <h5 style="color: rgb(26, 126, 207);"> <i>"Innovate • Intergate • Inspire"</i></h5>
+           🗓️ 12 - 14 th March 2026  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 📍ABC College Campus.Banglore.
+        
+        </td>
+        </td>
+        <td align="right">
+            <img src="https://mccbrisbane.org/wp-content/uploads/2016/12/Transparent-bg-Tech-Fest-logo.png"  width="300px" height="160px">
+        </td>
+        </tr>
+    </table> </center></header><hr>
+     <h1>REGISTRATION FORM — TECH FEST 2026</h1>
+        <div class="small">Fill all required fields and upload necessary documents.</div>
+      </div>
+      <div class="small">Contact: <a href="mailto:events@abccollege.edu.in">events@abccollege.edu.in</a></div>
+    </header>
+
+    <form id="regForm" novalidate>
+      <!-- Personal Details -->
+      <fieldset>
+        <legend>Personal Details</legend>
+        <div class="grid">
+          <div>
+            <label for="firstName">First Name *</label>
+            <input id="firstName" name="firstName" type="text" required />
+          </div>
+          <div>
+            <label for="lastName">Last Name *</label>
+            <input id="lastName" name="lastName" type="text" required />
+          </div>
+
+          <div>
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div>
+            <label for="phone">Phone *</label>
+            <input id="phone" name="phone" type="tel" pattern="^\d{10}$" placeholder="10 digit number" required />
+            <div class="small">Enter 10 digit mobile number (numbers only).</div>
+          </div>
+
+          <div>
+            <label for="password">Password *</label>
+            <input id="password" name="password" type="password" minlength="6" required />
+          </div>
+          <div>
+            <label for="confirmPassword">Confirm Password *</label>
+            <input id="confirmPassword" name="confirmPassword" type="password" minlength="6" required />
+            <div id="pwError" class="error" style="display:none">Passwords do not match.</div>
+          </div>
+
+          <div>
+            <label for="dob">Date of Birth</label>
+            <input id="dob" name="dob" type="date" />
+          </div>
+          <div>
+            <label for="age">Age</label>
+            <input id="age" name="age" type="number" min="10" max="120" />
+          </div>
+
+          <div>
+            <label for="aadhaar">Aadhaar</label>
+            <input id="aadhaar" name="aadhaar" type="text" pattern="^\d{12}$" placeholder="12 digit Aadhaar" />
+            <div class="small">Optional — numbers only.</div>
+          </div>
+          <div>
+            <label>Gender</label>
+            <div class="radios">
+              <label><input type="radio" name="gender" value="male" /> Male</label>
+              <label><input type="radio" name="gender" value="female" /> Female</label>
+              <label><input type="radio" name="gender" value="other" /> Other</label>
+            </div>
+          </div>
+
+          <div class="full">
+            <label for="photo">Photo (profile) *</label>
+            <div style="display:flex;gap:12px;align-items:center">
+              <input id="photo" name="photo" type="file" accept="image/*" required />
+              <img id="photoPreview" class="preview" alt="photo preview" style="display:none" />
+            </div>
+            <div class="small">Max 2MB recommended. JPG/PNG accepted.</div>
+          </div>
+        </div>
+      </fieldset><br>
+
+      <!-- Academic Details -->
+      <fieldset>
+        <legend>Academic Details</legend>
+        <div class="grid">
+          <div>
+            <label for="college">College Name *</label>
+            <input id="college" name="college" type="text" required />
+          </div>
+          <div>
+            <label for="course">Course *</label>
+            <select id="course" name="course" required>
+              <option value="">-- Select Course --</option>
+              <option>B.Tech</option>
+              <option>M.Tech</option>
+              <option>B.Sc</option>
+              <option>MCA</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="department">Department</label>
+            <input id="department" name="department" type="text" />
+          </div>
+          <div>
+            <label for="year">Year</label>
+            <select id="year" name="year">
+              <option value="">-- Select Year --</option>
+              <option>1st Year</option>
+              <option>2nd Year</option>
+              <option>3rd Year</option>
+              <option>4th Year</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="roll">Roll Number</label>
+            <input id="roll" name="roll" type="text" />
+          </div>
+          <div>
+            <label for="cgpa">CGPA (out of 10)</label>
+            <input id="cgpa" name="cgpa" type="number" step="0.01" min="0" max="10" />
+          </div>
+        </div>
+      </fieldset><br>
+
+      <!-- Event Selection -->
+      <fieldset>
+        <legend>Event Selection</legend>
+        <div class="full">
+          <label>Choose events you want to participate in (checkboxes)</label>
+          <div class="checkboxes" id="eventCheckboxes">
+            <label><input type="checkbox" name="events" value="Coding Challenge" /> Coding Challenge</label>
+            <label><input type="checkbox" name="events" value="Web Design" /> Web Design</label>
+            <label><input type="checkbox" name="events" value="Robotics War" /> Robotics War</label>
+            <label><input type="checkbox" name="events" value="Paper Presentation" /> Paper Presentation</label>
+            <label><input type="checkbox" name="events" value="Gaming Arena" /> Gaming Arena</label>
+            <label><input type="checkbox" name="events" value="Dance Battle" /> Dance Battle</label>
+            <label><input type="checkbox" name="events" value="Photography Competition" /> Photography Competition</label>
+            <label><input type="checkbox" name="events" value="Treasure Hunt" /> Treasure Hunt</label>
+          </div>
+          <div id="eventsError" class="error" style="display:none">Please select at least one event.</div>
+          <div class="events-summary" id="selectedEvents">Selected: none</div>
+        </div>
+
+        <div class="grid">
+          <div>
+            <label>Preferred Event Type</label>
+            <div class="radios">
+              <label><input type="radio" name="prefType" value="technical" /> Technical</label>
+              <label><input type="radio" name="prefType" value="cultural" /> Cultural</label>
+            </div>
+          </div>
+
+          <div>
+            <label for="eventCategory">Event Category</label>
+            <select id="eventCategory" name="eventCategory">
+              <option value="">-- Select Category --</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </div>
+
+          <div class="full">
+            <label>Programming Languages you know</label>
+            <div class="checkboxes">
+              <label><input type="checkbox" name="lang" value="HTML" /> HTML</label>
+              <label><input type="checkbox" name="lang" value="CSS" /> CSS</label>
+              <label><input type="checkbox" name="lang" value="JavaScript" /> JavaScript</label>
+              <label><input type="checkbox" name="lang" value="Python" /> Python</label>
+              <label><input type="checkbox" name="lang" value="C++" /> C++</label>
+              <label><input type="checkbox" name="lang" value="Java" /> Java</label>
+            </div>
+          </div>
+        </div>
+      </fieldset><br>
+
+      <!-- Address -->
+      <fieldset>
+        <legend>Address</legend>
+        <div class="grid">
+          <div class="full">
+            <label for="address">Address</label>
+            <textarea id="address" name="address"></textarea>
+          </div>
+          <div>
+            <label for="state">State</label>
+            <input id="state" name="state" type="text" />
+          </div>
+          <div>
+            <label for="city">City</label>
+            <input id="city" name="city" type="text" />
+          </div>
+          <div>
+            <label for="pincode">Pincode</label>
+            <input id="pincode" name="pincode" type="text" pattern="^\d{6}$" placeholder="6 digit" />
+          </div>
+        </div>
+      </fieldset><br>
+
+      <!-- Additional Information -->
+      <fieldset>
+        <legend>Additional Information</legend>
+        <div class="grid">
+          <div>
+            <label for="favLang">Favorite Programming Language</label>
+            <input id="favLang" name="favLang" type="text" />
+          </div>
+          <div>
+            <label for="expLevel">Experience Level</label>
+            <select id="expLevel" name="expLevel">
+              <option value="">-- Select Level --</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="resume">Resume Upload</label>
+            <input id="resume" name="resume" type="file" accept=".pdf,.doc,.docx" />
+            <div class="small">PDF or DOC (max 2MB recommended).</div>
+          </div>
+          <div>
+            <label for="tshirt">Preferred T-Shirt Size</label>
+            <select id="tshirt" name="tshirt">
+              <option value="">-- Select Size --</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <option>XXL</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="meal">Meal Preference</label>
+            <select id="meal" name="meal">
+              <option value="">-- Select Option --</option>
+              <option>Vegetarian</option>
+              <option>Non-Vegetarian</option>
+              <option>Vegan</option>
+              <option>Jain</option>
+            </select>
+          </div>
+          <div>
+            <label for="arrival">Arrival Time</label>
+            <input id="arrival" name="arrival" type="time" />
+          </div>
+
+          <div>
+            <label for="favColor">Favorite Color</label>
+            <input id="favColor" name="favColor" type="color" value="#0b66c2" />
+          </div>
+        </div>
+      </fieldset><br>
+
+      <!-- Social Media -->
+      <fieldset>
+        <legend>Social Media</legend>
+        <div class="grid">
+          <div>
+            <label for="linkedin">LinkedIn</label>
+            <input id="linkedin" name="linkedin" type="url" placeholder="https://linkedin.com/in/username" />
+          </div>
+          <div>
+            <label for="github">GitHub</label>
+            <input id="github" name="github" type="url" placeholder="https://github.com/username" />
+          </div>
+          <div class="full">
+            <label for="portfolio">Portfolio Website</label>
+            <input id="portfolio" name="portfolio" type="url" placeholder="https://your-site.example" />
+          </div>
+        </div>
+      </fieldset><br>
+
+      <!-- Buttons -->
+      <div class="btn-row">
+        <button type="reset" class="btn-ghost">Reset Form</button>
+        <button type="submit" class="btn-primary">Submit Registration</button>
+      </div>
+    </form><br>
+
+    <!-- Guidelines & FAQ -->
+    <div class="guidelines">
+      <strong>REGISTRATION GUIDELINES</strong>
+      <ol>
+        <li>Fill all details carefully.</li>
+        <li>Upload valid documents and a clear photo.</li>
+        <li>Bring your college ID card on the day of the event.</li>
+        <li>Reporting time is 8:30 AM unless specified otherwise.</li>
+        <li>Follow event rules and instructions from coordinators.</li>
+      </ol>
+    </div>
+
+    <div class="faq" style="margin-top:12px">
+      <strong>FAQ</strong>
+      <ul>
+        <li>What is TechFest 2026? — A three-day technical festival with competitions and workshops.</li>
+        <li>Who can participate? — Students from colleges and universities (check event-specific eligibility).</li>
+        <li>Is there a registration fee? — Varies by event; check the event details page.</li>
+        <li>What is the last date to register? — See the homepage or registration announcement.</li>
+        <li>Will certificates be provided? — Yes, certificates for participants and winners.</li>
+      </ul>
+    </div>
+  </div>
+ <footer>
+        <table style="width: 80%;">
+            <td>
+        🌐<a href="">Follow Us:</a>
+         <img src="https://freepnglogo.com/images/all_img/facebook-logo.png" width="20px"> 
+        <img src="https://static.vecteezy.com/system/resources/previews/021/495/954/original/instagram-logo-icon-free-png.png" width="20px">
+        <img src="https://pngdownload.io/wp-content/uploads/2023/12/YouTube-Logo-PNG-Symbol-for-Video-Platform-Transparent-jpg.webp"  width="20px">
+        <img src="https://cdn.freebiesupply.com/logos/large/2x/linkedin-icon-logo-png-transparent.png"  width="20px">
+        </td>
+        <td>
+            &copy; 2026 ABC College of Engineering. All Rights Reserved.
+        </td>
+        <td>
+        <a href="#head">⬆BAck to Top</a>
+            </td>
+  
+</body>
+</html>
